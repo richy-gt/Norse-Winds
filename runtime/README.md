@@ -1,0 +1,1 @@
+Capa de compatibilidad Win32 que permite ejecutar lógica x86 en entorno ARM64 mediante emulación o traducción dinámica.

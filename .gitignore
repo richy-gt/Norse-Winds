@@ -1,0 +1,9 @@
+gamefiles/
+build/
+exports/
+*.exe
+*.dll
+.venv/
+__pycache__/
+.clinerules
+.idea

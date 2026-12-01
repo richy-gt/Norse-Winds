@@ -1,0 +1,1 @@
+Programa que convierte disassembly (código desensamblado) a C++ compilable para Android.

@@ -1,0 +1,1 @@
+Tests diferenciales para verificar funcionalidad tras cada transformación o compilación.

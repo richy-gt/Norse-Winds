@@ -1,0 +1,1 @@
+Scripts y herramientas de análisis (Python, Ghidra) para desensamblar e interpretar el binario del juego.

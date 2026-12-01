@@ -1,0 +1,1 @@
+Configuración y código del proyecto Android usando NDK y CMake para recompilación estática de componentes del juego.
